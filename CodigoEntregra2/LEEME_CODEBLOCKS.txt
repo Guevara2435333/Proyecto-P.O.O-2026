@@ -1,0 +1,20 @@
+Proyecto BlackJack para Code::Blocks
+
+Para abrir el proyecto:
+1. Abra Code::Blocks.
+2. Seleccione File > Open.
+3. Abra el archivo BlackJack.cbp que esta en esta misma carpeta.
+4. Use Build and run para compilar y ejecutar.
+
+Los archivos necesarios para el proyecto son:
+- BlackJack.cbp
+- main.cpp
+- card.cpp / card.h
+- deck.cpp / deck.h
+- participant.cpp / participant.h
+- player.cpp / player.h
+- dealer.cpp / dealer.h
+- game.cpp / game.h
+
+La carpeta Archivos_Replit_no_usar contiene archivos antiguos de Replit o generados automaticamente.
+No son necesarios para trabajar en Code::Blocks.
